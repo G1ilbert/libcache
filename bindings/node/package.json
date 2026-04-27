@@ -1,0 +1,12 @@
+{
+  "name": "libcache-node",
+  "version": "1.0.0",
+  "description": "N-API binding for libcache (thread-safe LRU + memory pool)",
+  "main": "index.js",
+  "scripts": {
+    "install": "node-gyp rebuild",
+    "build":   "node-gyp rebuild"
+  },
+  "gypfile": true,
+  "engines": { "node": ">=14" }
+}
